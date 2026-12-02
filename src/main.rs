@@ -3,6 +3,7 @@ use std::time::SystemTime;
 use structopt::StructOpt;
 
 mod day1;
+mod day2;
 
 // https://stackoverflow.com/questions/71515747/what-is-the-easiest-way-to-time-a-function-call-for-testing-purposes
 fn timeit<F: Fn()>(f: F) {
@@ -25,6 +26,10 @@ fn main() {
         1 => {
             timeit(day1::part1);
             timeit(day1::part2);
+        }
+        2 => {
+            timeit(day2::part1);
+            timeit(day2::part2);
         }
         _ => eprintln!("Invalid day."),
     }
