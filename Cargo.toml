@@ -7,3 +7,4 @@ edition = "2024"
 itertools = "0.14.0"
 regex = "1.13.2"
 structopt = "0.3.26"
+numbers = { git = "https://github.com/a1ts-a1t/bboids" }
